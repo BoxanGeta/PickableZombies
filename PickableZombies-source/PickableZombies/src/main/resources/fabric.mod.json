@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "pickablezombies",
+  "version": "${version}",
+  "name": "Pickable Zombies",
+  "description": "Sneak + right-click a zombie to turn it into an item and keep it in your inventory. Right-click a block to release it.",
+  "authors": ["You"],
+  "license": "MIT",
+  "icon": "assets/pickablezombies/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.example.pickablezombies.PickableZombies"]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": ">=26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
